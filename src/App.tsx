@@ -26,7 +26,9 @@ function App() {
         {/* Background Image & Olive/Green Gradient Overlay */}
         <div
           className="fixed inset-0 -z-10 bg-cover bg-center bg-no-repeat animate-zoom "
-          style={{ backgroundImage: "url('/images/universiteAlger.jpg')" }}
+          style={{
+            backgroundImage: "url('/src/assets/images/universiteAlger.jpg')",
+          }}
         >
           <div
             className="absolute inset-0"
